@@ -1,6 +1,6 @@
 module github.com/projectdiscovery/ipranger
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/projectdiscovery/hmap v0.0.22
@@ -34,8 +34,8 @@ require (
 	github.com/tidwall/tinyqueue v0.1.1 // indirect
 	go.etcd.io/bbolt v1.3.7 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	golang.org/x/net v0.15.0 // indirect
-	golang.org/x/sys v0.12.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
